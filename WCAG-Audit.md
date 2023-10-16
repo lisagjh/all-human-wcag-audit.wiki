@@ -13,8 +13,14 @@ Names & labels:
 Oplossing: tussen tekst die te onderscheiden is voor screen reader gebruikers, `aria-labe`l attribuut gebruiken of `aria-labelledby` naar element met tekst die wel te onderscheiden is met een screen reader.
 
 * Image elements do not have [alt] attributes
+Oplossing: bij elk `img` element een `alt` attribuut met een beschrijving toevoegen.
+
 * <frame> or <iframe> elements do not have a title
+Oplossing: voeg een `title` attribuut toe aan `iframe` elementen.
+
 * Links do not have a discernible name
+Oplossing: geef de links zichtbare namen, gebruik geen device-specific JavaScript events maar device-independent events.
+
 
 Contrast:
 * Background and foreground colors do not have a sufficient contrast ratio.
