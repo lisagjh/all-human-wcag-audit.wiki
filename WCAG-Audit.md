@@ -2,3 +2,60 @@ Ik heb gekozen om [de site van mijn oude voetbalclub](https://www.fcaalsmeer.nl/
 
 
 <img width="529" alt="Scherm­afbeelding 2023-10-16 om 11 43 49" src="https://github.com/lisagjh/all-human-wcag-audit/assets/131701505/a9b7d9a4-6f74-4641-803b-cdacb117f409">
+Zoals op deze foto te zien is, is de score niet best. 
+
+## Rapport
+Er waren een aantal problemen bij deze site. Voornamelijk met de semantiek.
+
+### Problemen
+Names & labels:
+* Buttons do not have an accessible name
+* Image elements do not have [alt] attributes
+* <frame> or <iframe> elements do not have a title
+* Links do not have a discernible name
+
+Contrast:
+* Background and foreground colors do not have a sufficient contrast ratio.
+
+Navigation:
+* Heading elements are not in sequentially-descending order
+
+
+### Passed audits
+* [aria-*] attributes match their roles
+* [aria-hidden="true"] is not present on the document <body>
+* [aria-*] attributes have valid values
+* [aria-*] attributes are valid and not misspelled
+* [user-scalable="no"] is not used in the <meta name="viewport"> element and the [maximum-scale] attribute is not less than 5.
+* [aria-hidden="true"] elements do not contain focusable descendents
+* Document has a <title> element
+* [id] attributes on active, focusable elements are unique
+* <html> element has a [lang] attribute
+* <html> element has a valid value for its [lang] attribute
+* Form elements have associated labels
+* Links are distinguishable without relying on color.
+* Lists contain only <li> elements and script supporting elements (<script> and <template>).
+* List items (<li>) are contained within <ul>, <ol> or <menu> parent elements
+* Tables use <caption> instead of cells with the [colspan] attribute to indicate a caption.
+* Cells in a <table> element that use the [headers] attribute refer to table cells within the same table.
+* Values assigned to role="" are valid ARIA roles.
+* Image elements do not have [alt] attributes that are redundant text.
+* Tables have different content in the summary attribute and <caption>.
+
+
+
+
+
+Lighthouse:
+* Run test en maak screenshot van de score
+* Bekijk het rapport en documenteer de problemen en goed uitkomsten in de wiki
+* Schrijf bij elk deel wat het betekent
+* Schrijf bij de problemen hoe je dit in code zou kunnen oplossen
+
+Handmatige test:
+* Lees de handmatige checks die in het lighthouse rapport worden benoemd
+* Vergelijk de lijst me checklist van het A11Y project checklist
+* Doe de handmatige test: How To Do an Accessibility Review
+* Test met een screenreader: zelfde link
+* Test interactive elements en headings and landmarks
+* Documenteer in wiki
