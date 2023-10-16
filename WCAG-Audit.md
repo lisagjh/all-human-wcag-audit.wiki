@@ -35,11 +35,11 @@ Navigation:
 * Form elements have associated labels
 * Links are distinguishable without relying on color.
 * Lists contain only `<li>` elements and script supporting elements (`<script>` and `<template>`).
-* List items (<li>) are contained within <ul>, <ol> or <menu> parent elements
-* Tables use <caption> instead of cells with the [colspan] attribute to indicate a caption.
-* Cells in a <table> element that use the [headers] attribute refer to table cells within the same table.
+* List items (`<li>`) are contained within `<ul>`, `<ol>` or `<menu>` parent elements
+* Tables use `<caption>` instead of cells with the `[colspan`] attribute to indicate a caption.
+* Cells in a `<table>` element that use the `[headers]` attribute refer to table cells within the same table.
 * Values assigned to role="" are valid ARIA roles.
-* Image elements do not have [alt] attributes that are redundant text.
+* Image elements do not have `[alt]` attributes that are redundant text.
 * Tables have different content in the summary attribute and <caption>.
 
 
