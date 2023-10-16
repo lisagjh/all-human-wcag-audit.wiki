@@ -34,7 +34,7 @@ Navigation:
 * <html> element has a valid value for its [lang] attribute
 * Form elements have associated labels
 * Links are distinguishable without relying on color.
-* Lists contain only <li> elements and script supporting elements (<script> and <template>).
+* Lists contain only `<li>` elements and script supporting elements (`<script>` and `<template>`).
 * List items (<li>) are contained within <ul>, <ol> or <menu> parent elements
 * Tables use <caption> instead of cells with the [colspan] attribute to indicate a caption.
 * Cells in a <table> element that use the [headers] attribute refer to table cells within the same table.
