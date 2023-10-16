@@ -24,9 +24,11 @@ Oplossing: geef de links zichtbare namen, gebruik geen device-specific JavaScrip
 
 Contrast:
 * Background and foreground colors do not have a sufficient contrast ratio.
+Oplossing: veel van deze "failing elements" waren kleine grijze tekst op een witte achtergrond, wat niet echt belangrijke informatie is. Andere waren de groene knoppen met witte tekst. Er zijn sites/browser extensies/devtools? waar je het kleurcontrast kan checken en aan de hand daarvan het contrast kan vergroten. 
 
 Navigation:
 * Heading elements are not in sequentially-descending order
+Oplossing: headings op de juiste volgorde gebruiken, niet zo van een h2 naar een h4 gaan.
 
 
 ### Passed audits
