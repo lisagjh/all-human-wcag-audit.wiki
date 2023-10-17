@@ -4,7 +4,7 @@ Ik heb gekozen om [de site van mijn oude voetbalclub](https://www.fcaalsmeer.nl/
 <img width="529" alt="Scherm­afbeelding 2023-10-16 om 11 43 49" src="https://github.com/lisagjh/all-human-wcag-audit/assets/131701505/a9b7d9a4-6f74-4641-803b-cdacb117f409">
 Zoals op deze foto te zien is, is de score niet best. 
 
-## Rapport
+## Lighthouse Test
 Er waren een aantal problemen bij deze site. Voornamelijk met de semantiek.
 
 ### Problemen
@@ -53,19 +53,7 @@ Oplossing: headings op de juiste volgorde gebruiken, niet zo van een h2 naar een
 * Tables have different content in the summary attribute and <caption>.
 
 
-
-
-
-Lighthouse:
-* Run test en maak screenshot van de score
-* Bekijk het rapport en documenteer de problemen en goed uitkomsten in de wiki
-* Schrijf bij elk deel wat het betekent
-* Schrijf bij de problemen hoe je dit in code zou kunnen oplossen
-
-Handmatige test:
-* Lees de handmatige checks die in het lighthouse rapport worden benoemd
-* Vergelijk de lijst me checklist van het A11Y project checklist
-* Doe de handmatige test: How To Do an Accessibility Review
-* Test met een screenreader: zelfde link
-* Test interactive elements en headings and landmarks
-* Documenteer in wiki
+## Handmatige test
+Voor de handmatige test heb ik eerst het artikel [How To Do an Accessibility Review](https://web.dev/articles/how-to-review) doorgelezen.
+Ik ben begonnen met door de site te tabben. Dit werkt niet. De zoekbalk pakt ie wel, maar er is geen focus state op, dus je moet echt zien dat de zoekbalk een stukje groter word en dat je kan typen. 
+Er staan een aantal images op de website, zo staat er in de header een logo en een foto van een volle tribune. Hier staan geen alt attributen bij. Ook staan er logo's van de sponsoren, die geen alt attribuut hebben. De gebruikelijke regel hier, volgens het artikel, is dat er geen alt nodig is als de img alleen voor presentatie doeleinden is, en geen essentiële informatie. 
