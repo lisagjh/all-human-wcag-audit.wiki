@@ -1,12 +1,18 @@
 Ik heb gekozen om [de site van mijn oude voetbalclub](https://www.fcaalsmeer.nl/) te testen. 
 
-<img width="500" alt="Scherm­afbeelding 2023-10-18 om 11 00 30" src="https://github.com/lisagjh/all-human-wcag-audit/assets/131701505/60859141-9159-4e0b-86bd-75748dfd430f">
 
-<img width="500" alt="Scherm­afbeelding 2023-10-16 om 11 43 49" src="https://github.com/lisagjh/all-human-wcag-audit/assets/131701505>
+![Screenshot 2023-10-18 at 10-58-52 FC Aalsmeer](https://github.com/lisagjh/all-human-wcag-audit/assets/131701505/0c035297-ff5e-45bd-b528-d7d8e8ca9643)
 
-Zoals op deze foto te zien is, is de score niet best. 
+
+
+
 
 ## Lighthouse Test
+
+Zoals op deze afbeelding te zien is, is de score niet best. 
+
+<img width="750" alt="Scherm­afbeelding 2023-10-18 om 11 00 30" src="https://github.com/lisagjh/all-human-wcag-audit/assets/131701505/60859141-9159-4e0b-86bd-75748dfd430f">
+
 Er waren een aantal problemen bij deze site. Voornamelijk met de semantiek.
 
 ### Problemen
