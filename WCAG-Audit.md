@@ -1,3 +1,6 @@
+## Opdracht
+Doe een WCAG test op een bestaande website en rapporteer daarover.
+
 Ik heb gekozen om [de site van mijn oude voetbalclub](https://www.fcaalsmeer.nl/) te testen. 
 
 
