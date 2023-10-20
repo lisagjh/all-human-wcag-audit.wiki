@@ -22,7 +22,7 @@ Er waren een aantal problemen bij deze site. Voornamelijk met de semantiek.
 Names & labels:
 * Buttons do not have an accessible name
 
-Oplossing: tussen tekst die te onderscheiden is voor screen reader gebruikers, `aria-labe`l attribuut gebruiken of `aria-labelledby` naar element met tekst die wel te onderscheiden is met een screen reader.
+Oplossing: tussen tekst die te onderscheiden is voor screen reader gebruikers, `aria-label` attribuut gebruiken of `aria-labelledby` naar element met tekst die wel te onderscheiden is met een screen reader.
 
 * Image elements do not have [alt] attributes
 
